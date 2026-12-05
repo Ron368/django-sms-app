@@ -15,7 +15,6 @@ PyJWT==2.15.1
 python-dotenv==1.2.4
 requests==2.34.2
 sqlparse==0.6.1
-twilio==9.14.0
 tzdata==2026.6
 urllib3==2.8.0
 yarl==1.25.1
