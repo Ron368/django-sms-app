@@ -6,9 +6,9 @@ Django SMS Sender is a web application that lets users enter an international ph
 
 | Group Member | Assigned Responsibility |
 | --- | --- |
-| [Christopher Sanico] | Django project setup, views, URLs, and application logic |
-| [Ronald Aguillas] | User interface, forms, validation, and user feedback |
-| [Mae Kyla L. Allorin] | TextBee API integration and SMS service logic, testing, documentation, and demonstration |
+| Christopher Sanico | Django project setup, views, URLs, and application logic |
+| Ronald Aguillas | User interface, forms, validation, and user feedback |
+| Mae Kyla L. Allorin | TextBee API integration and SMS service logic, testing, documentation, and demonstration |
 
 ## Main Features
 
